@@ -48,15 +48,15 @@
     "D_non_adjacent_breadcrumb_step": 0
   },
   "anchorProvenance": {
-    "observed": 61,
-    "inferred": 0,
+    "observed": 0,
+    "inferred": 11,
     "self": 0,
     "unknown": []
   },
   "observed": {
-    "plansInspected": 61,
-    "awayPartySamples": 61,
-    "breadcrumbStepsChecked": 641,
+    "plansInspected": 11,
+    "awayPartySamples": 172,
+    "breadcrumbStepsChecked": 4522,
     "lostPartiesObserved": 0
   },
   "verdict": "PASS"
