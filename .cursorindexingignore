@@ -1,0 +1,17 @@
+# Generated and dependency trees
+node_modules/
+dist/
+coverage/
+artifacts/
+.git/
+
+# Bulk evidence is retained on disk but is poor semantic-index context.
+docs/evidence/**/*.json
+docs/evidence/**/*.jsonl
+docs/evidence/**/*.txt
+docs/evidence/**/*.stderr
+docs/evidence/**/*.stdout
+docs/evidence/**/*.patch
+docs/evidence/**/*.csv
+docs/evidence/**/*.tsv
+

@@ -1,0 +1,16 @@
+# Generated and dependency trees
+node_modules/
+dist/
+coverage/
+artifacts/
+.git/
+
+# Retain evidence on disk without indexing bulky machine-readable output.
+docs/evidence/**/*.json
+docs/evidence/**/*.jsonl
+docs/evidence/**/*.txt
+docs/evidence/**/*.stderr
+docs/evidence/**/*.stdout
+docs/evidence/**/*.patch
+docs/evidence/**/*.csv
+docs/evidence/**/*.tsv

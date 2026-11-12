@@ -1,0 +1,15 @@
+---
+description: Active repository map and simulation safety contract
+alwaysApply: true
+---
+
+- Read `AGENTS.override.md` and `ARCHITECTURE.md` first. Consult focused sections of `AGENTS.md` and `CLAUDE.md` for checkpoint history and subsystem contracts.
+- Preserve dirty work and current checkpoint scope. Do not push, merge, deploy, rewrite history, or change external systems unless explicitly requested.
+- Keep `src/sim` deterministic and independent from UI, render, store, worker, and DOM concerns.
+- The worker owns the live world; UI/store values are snapshots or projections.
+- Separate physical truth from band observation, inference, memory, and reports. Never make decisions from omniscient debug/UI data.
+- Preserve seeded determinism, bounded histories/caches, diagnostics-off parity, step-mode equivalence, and causal season-order invariance.
+- Find the authoritative writer and production reader before editing. Fix causal sources rather than presentation symptoms.
+- Reproduce behavior, run focused controls/audits, then build. Never infer “all audits pass” from a build or an old report.
+- Update `ARCHITECTURE.md`, `src/architecture/graphData.ts`, and focused context docs when ownership or lifecycle changes materially.
+
