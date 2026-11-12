@@ -19,3 +19,6 @@ docs/superpowers/
 
 # Local assistant/tool cache (design/config files remain tracked)
 .impeccable/hook.cache.json
+
+# Overnight orchestrator log
+STATE/overnight.log
