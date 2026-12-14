@@ -1,6 +1,6 @@
 # Setup report (written 2026-11-12 ~01:07)
 
-**Repo:** ~/society-engine (TypeScript, ~150k lines). The Rust repo ~/Developer/society-engine-rs was not touched.
+**Repo:** ~/Developer/sims/society-engine/society-engine (TypeScript, ~150k lines). The Rust repo ~/Developer/sims/society-engine/society-engine-rs was not touched.
 
 **Branches**
 - backup/pre-overnight-2026-11-12: your untracked files (ARCHITECTURE.md, PROJECT_STATE.md, docs/rebuild/, editor ignore files) committed in a0925e3. Nothing tracked was modified. The original branch checkpoint/dynamic-fission-provisional-successor-38 is back at 11f0859.
